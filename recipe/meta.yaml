@@ -4,7 +4,7 @@
 
 package:
   name: r-canyonb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/fair-ease/CANYON-B/archive/refs/tags/v.{{ version }}.tar.gz
@@ -12,7 +12,7 @@ source:
 
 build:
   merge_build_host: true  # [win]
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
